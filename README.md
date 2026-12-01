@@ -1,2 +1,2 @@
 # frontend-practice
-proyek dari frontend-practice
+proyek-proyek dari frontend-practice
